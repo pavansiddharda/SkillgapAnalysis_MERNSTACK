@@ -65,3 +65,6 @@ frontend/.vite/
 *.swo
 *.tmp
 *.temp
+SkillGap_FSD/backend/.env
+SkillGap_FSD/backend/node_modules/
+SkillGap_FSD/frontend/node_modules/

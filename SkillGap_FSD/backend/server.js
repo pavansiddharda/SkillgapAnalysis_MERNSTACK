@@ -37,6 +37,7 @@ app.use('/api/analysis', require('./routes/analysisRoutes'));
 app.use('/api/job-postings', require('./routes/jobPostingRoutes'));
 app.use('/api/applications', require('./routes/applicationRoutes'));
 app.use('/api/messages', require('./routes/messageRoutes'));
+app.use('/api/chatbot', require('./routes/chatbotRoutes'));
 
 const PORT = process.env.PORT || 5000;
 

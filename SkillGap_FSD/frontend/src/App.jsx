@@ -14,6 +14,7 @@ import Applications from './pages/Applications';
 import PostJob from './pages/PostJob';
 import JobApplicants from './pages/JobApplicants';
 import Messages from './pages/Messages';
+import Chatbot from './components/Chatbot';
 import './App.css';
 
 // Protected Route Component
@@ -107,6 +108,7 @@ function App() {
             } 
           />
         </Routes>
+        <Chatbot />
       </div>
     </Router>
   );
